@@ -1,0 +1,7 @@
+# Copy this file to .dev.vars and fill in your own key. Never commit .dev.vars.
+# This project uses the Gemini API through its OpenAI-compatible endpoint.
+LLM_API_KEY=
+LLM_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai
+LLM_MODEL=gemini-3.5-flash-lite
+# Set LLM_MOCK=1 to demo the UI with sample data and no real API calls.
+# LLM_MOCK=1

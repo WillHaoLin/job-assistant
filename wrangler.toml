@@ -1,0 +1,16 @@
+name = "job-assistant"
+main = "worker/index.ts"
+compatibility_date = "2024-11-01"
+
+# Serve the built frontend (dist/) from the same Worker in production.
+[assets]
+directory = "./dist"
+
+# Non-secret LLM settings (Gemini via its OpenAI-compatible endpoint).
+[vars]
+LLM_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai"
+LLM_MODEL = "gemini-3.5-flash-lite"
+
+# Secrets (LLM API key) are NOT stored here.
+# Local dev: put them in .dev.vars (gitignored).
+# Production: npx wrangler secret put LLM_API_KEY
