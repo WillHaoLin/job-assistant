@@ -4,6 +4,8 @@
 
 這是 AI 應用開發作品集的主作品，目標是在 3 個月內完成並開始投遞相關職缺。
 
+**線上 Demo**：https://job-assistant.l3336669992002.workers.dev
+
 ## 技術棧
 
 - 前端：React + Vite + TypeScript
@@ -12,7 +14,7 @@
 
 ## 目前狀態
 
-介面可輸入職缺與履歷並顯示結構化結果；後端 `/api/analyze` 已串接真實 LLM API（OpenAI 相容介面，供應商與模型由環境變數設定），要求模型回傳結構化 JSON 並在後端驗證格式。未設定金鑰時回傳明確錯誤；設定 `LLM_MOCK=1` 可用範例資料展示介面。
+已部署到 Cloudflare Workers，介面可輸入職缺與履歷並顯示結構化結果；後端 `/api/analyze` 已串接真實 LLM API（OpenAI 相容介面，供應商與模型由環境變數設定），要求模型回傳結構化 JSON 並在後端驗證格式。正式環境需設定 `LLM_API_KEY` secret 才能啟用真實分析，未設定時回傳明確錯誤；本機設定 `LLM_MOCK=1` 可用範例資料展示介面。
 
 ## 本機開發
 
